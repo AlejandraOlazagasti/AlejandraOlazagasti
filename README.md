@@ -14,6 +14,10 @@ Hoy: **arquitectura hexagonal**, **edge deployments**, **Three.js**, pipelines c
 
 **Soy CPO de <a href="https://pineaipple.com.mx" target="_blank">PineAipple</a>**, una fábrica de software: hacemos que los clientes de un negocio lo encuentren, le escriban y que todo lo demás se haga solo. Desarrollo software para una de las empresas de comunicación más grandes de México. No he dejado de comunicar — solo cambié el canal.
 
+<p align="center">
+  <a href="https://alejandra-olazagasti.netlify.app/" target="_blank"><img src="https://img.shields.io/badge/%E2%86%92_Ver_portafolio_completo-2EE6D0?style=for-the-badge&labelColor=0d1117&color=2EE6D0" alt="Ver portafolio completo"/></a>
+</p>
+
 ---
 
 **Frontend**
@@ -58,7 +62,7 @@ Mascota 3D que se arma en tiempo real. Scrollytelling narrativo. Patrón de circ
 
 ---
 
-### ↗ Plataforma PineAipple
+### <a href="https://app.pineaipple.com.mx/" target="_blank">↗ Plataforma PineAipple</a>
 
 Monorepo de microservicios: panel de contenido, facturación, IAM, onboarding. Arquitectura hexagonal en producción.
 
@@ -80,6 +84,8 @@ Monorepo de microservicios: panel de contenido, facturación, IAM, onboarding. A
 
 ---
 
+<a href="https://alejandra-olazagasti.netlify.app/" target="_blank"><img src="https://img.shields.io/badge/Portafolio-2EE6D0?style=flat-square&logoColor=black"/></a>
+&nbsp;
 <a href="https://www.linkedin.com/in/alejandra-olazagasti/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white"/></a>
 &nbsp;
 <a href="https://pineaipple.com.mx" target="_blank"><img src="https://img.shields.io/badge/PineAipple-F5A200?style=flat-square"/></a>
